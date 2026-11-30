@@ -40,4 +40,6 @@ config rule
 EOF
 
 # 强制禁用 rust 的 download-ci-llvm
-find feeds/packages/lang/rust -name "*.toml" -exec sed -i 's/download-ci-llvm.*/download-ci-llvm = false/' {} \; 2>/dev/null || true
+#find feeds/packages/lang/rust -name "*.toml" -exec sed -i 's/download-ci-llvm.*/download-ci-llvm = false/' {} \; 2>/dev/null || true
+
+sed -i 's/--set=llvm.download-ci-llvm=true/--set=llvm.download-ci-llvm=false/' feeds/packages/lang/rust/Makefile
