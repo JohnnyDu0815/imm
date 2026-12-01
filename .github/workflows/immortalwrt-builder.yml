@@ -13,7 +13,7 @@
 name: immortalwrt-builder
 
 on:
-  #自动编译：每周日早上0点
+  #自动编译：每日早上0点
   schedule:
     - cron: 0 16 * * *
   #手动编译
