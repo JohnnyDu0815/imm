@@ -163,7 +163,7 @@ jobs:
         keep_minimum_runs: 2
 
     - name: Remove old Releases
-      uses: shidahuilang/delete-older-releases@v0.2
+      uses: shidahuilang/delete-older-releases@v0.2.0
       if: env.UPLOAD_RELEASE == 'true' && !cancelled()
       with:
         keep_latest: 7
